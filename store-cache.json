@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T06:31:18.109Z",
+  "lastUpdated": "2026-12-05T14:51:24.890Z",
   "games": {
     "holeIt3d": {
       "title": "Hole It 3D!",
@@ -11,10 +11,10 @@
           "store": "app_store",
           "appId": "6740699102",
           "country": "vn",
-          "ratingCount": 878,
-          "averageRating": 4.55,
+          "ratingCount": 909,
+          "averageRating": 4.56,
           "version": "1.34.12",
-          "estimatedMinInstalls": 26340,
+          "estimatedMinInstalls": 27270,
           "downloadsBracket": "10K+"
         }
       ]
@@ -162,10 +162,10 @@
           "store": "app_store",
           "appId": "1542502766",
           "country": "us",
-          "ratingCount": 11271,
+          "ratingCount": 11269,
           "averageRating": 4.46,
           "version": "8.03",
-          "estimatedMinInstalls": 338130,
+          "estimatedMinInstalls": 338070,
           "downloadsBracket": "100K+"
         }
       ]
@@ -198,7 +198,7 @@
           "store": "google_play",
           "packageId": "com.manabreak.duocrimesquad",
           "installsValue": 10000,
-          "exactInstalls": 11777,
+          "exactInstalls": 11778,
           "downloadsBracket": "10K+"
         }
       ]
