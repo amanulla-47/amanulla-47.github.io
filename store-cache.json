@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T14:09:07.563Z",
+  "lastUpdated": "2026-12-30T13:19:21.253Z",
   "games": {
     "holeIt3d": {
       "title": "Hole It 3D!",
@@ -11,10 +11,10 @@
           "store": "app_store",
           "appId": "6740699102",
           "country": "vn",
-          "ratingCount": 1221,
+          "ratingCount": 1228,
           "averageRating": 4.52,
           "version": "1.36.05",
-          "estimatedMinInstalls": 36630,
+          "estimatedMinInstalls": 36840,
           "downloadsBracket": "10K+"
         }
       ]
@@ -47,10 +47,10 @@
           "store": "app_store",
           "appId": "1535441769",
           "country": "us",
-          "ratingCount": 12338,
+          "ratingCount": 12340,
           "averageRating": 4.61,
           "version": "8.01",
-          "estimatedMinInstalls": 370140,
+          "estimatedMinInstalls": 370200,
           "downloadsBracket": "100K+"
         }
       ]
